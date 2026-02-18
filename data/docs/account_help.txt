@@ -1,0 +1,7 @@
+Account Help:
+
+Users can reset passwords using the "Forgot Password" option.
+Accounts get locked after 5 failed login attempts.
+Contact customer care to unlock accounts.
+
+Email: support@enterprise.com
